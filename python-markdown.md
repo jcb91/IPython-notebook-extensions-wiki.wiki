@@ -28,7 +28,7 @@ This is indicated by the "trusted" check mark:
 
 ![trusted](trusted.png)
 
-If you see the "unstrusted" question mark, use File->Trust Notebook in the menu.
+If you see the "untrusted" question mark, use File->Trust Notebook in the menu.
 
 **Caution: If you trust a notebook, you allow it to execute any Python code that is contained between the `{{...}}` curly braces on your PC.**
 
@@ -47,7 +47,7 @@ After rendering the markdown cell:
 Python code is only executed when the notebook is trusted. So if your original Python code is still shown in 
 rendered markdown output, please make sure your notebook is trusted.
 
-**Caution:** There is no restriction in the expression you can embedd in `{{ }}`. Be careful as you might crash your 
+**Caution:** There is no restriction in the expression you can embed in `{{ }}`. Be careful as you might crash your 
 browser if you return too large datasets.
 
 
@@ -74,7 +74,7 @@ The extension overrides the `textcell.MarkdownCell.prototype.render` function an
 double curly braced `{{ <expr> }}`. It then executes the expression and replaces it with the result returned from Python, embedded
 in a `<span>` tag.
 Additionally, the result is saved in the metadata of the markdown cell, i.e. `cell.metadata.variables[varname]`.
-This stored value is displayed when reloading the notebook and used for the nbconvert preprocesser.
+This stored value is displayed when reloading the notebook and used for the nbconvert preprocessor.
 
 The preprocessor `pre_pymarkdown.PyMarkdownPreprocessor` allows `nbconvert` to display the computed variables
 when converting the notebook to an output file format.
